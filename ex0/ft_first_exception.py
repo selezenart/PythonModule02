@@ -5,8 +5,7 @@ def input_temperature(temp_str: str) -> int:
 
 
 def test_temperature() -> None:
-    for _ in range(2):
-        temp = input("Enter temperature: ")
+    for temp in ("25", "abc"):
         print(f"Input data is '{temp}'")
         try:
             value = input_temperature(temp)
@@ -14,7 +13,7 @@ def test_temperature() -> None:
             print(f"Caught input_temperature error: {e}")
         else:
             print(f"Temperature is now {value}°C")
-        print("All tests completed - program didn't crash!")
+    print("All tests completed - program didn't crash!")
 
 
 if __name__ == "__main__":
