@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 
 def input_temperature(temp_str: str) -> int:
-    temp_int = int(temp_str)
+    temp_int: int = int(temp_str)
     if temp_int < 0:
         raise Exception(f"{temp_int}°C is too cold for plants (min 0°C)")
     elif temp_int > 40:
