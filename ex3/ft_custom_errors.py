@@ -24,9 +24,7 @@ def check_water() -> None:
     raise WaterError("Not enough water in the tank!")
 
 
-if __name__ == "__main__":
-    print("=== Custom Garden Errors Demo ===\n")
-
+def test_func() -> None:
     print("Testing PlantError...")
     try:
         check_plant()
@@ -47,3 +45,8 @@ if __name__ == "__main__":
             print(f"Caught GardenError: {e}")
 
     print("\nAll custom error types work correctly!")
+
+
+if __name__ == "__main__":
+    print("=== Custom Garden Errors Demo ===\n")
+    test_func()
